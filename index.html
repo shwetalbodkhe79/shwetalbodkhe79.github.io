@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shwetal Bodkhe - Full-Stack Developer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* --- Custom CSS for Skill Bars and Hover Effects --- */
+        
+        /* The main skill bar container */
+        .skill-bar {
+            background-color: #e5e7eb; /* Gray-200 */
+            border-radius: 9999px;
+            height: 0.75rem; /* h-3 */
+            overflow: hidden;
+        }
+
+        /* The animated progress bar inside the container */
+        .skill-progress {
+            background-color: #3b82f6; /* Blue-500 */
+            height: 100%;
+            width: 0; /* Starts at 0 width for the animation */
+            transition: width 1s ease-out; /* Smooth animation over 1 second */
+            border-radius: 9999px;
+        }
+
+        /* Project card hover effect */
+        .project-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* Shadow-lg */
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-white shadow-md">
+        <div class="max-w-4xl mx-auto p-6 flex flex-col sm:flex-row justify-between items-center">
+            <div class="text-center sm:text-left">
+                <h1 class="text-4xl font-extrabold text-blue-600">Bodkhe Shwetal</h1>
+                <p class="text-xl font-medium text-gray-600 mt-1">Full-Stack Java Developer | MCA</p>
+            </div>
+            <div class="text-sm text-gray-500 mt-4 sm:mt-0 sm:text-right">
+                <p>📧 Email: <a href="mailto:shwetalbodkhe77@gmail.com" class="hover:text-blue-600">shwetalbodkhe77@gmail.com</a></p>
+                <p>📞 Phone: <a href="tel:+918265026879" class="hover:text-blue-600">+91 8265026879</a></p>
+                <p>🔗 <a href="https://linkedin.com/in/shwetal-bodkhe-718728355" target="_blank" class="hover:text-blue-600">LinkedIn</a> | <a href="https://github.com/shwetalbodkhe79" target="_blank" class="hover:text-blue-600">GitHub</a></p>
+                <p>💻 <a href="https://leetcode.com/u/zRwYpkArW1/" target="_blank" class="hover:text-blue-600">LeetCode Profile</a></p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto p-6 space-y-12">
+        
+        <section class="bg-white p-6 rounded-lg shadow-lg">
+            <h2 class="text-2xl font-bold border-b-2 border-blue-500 pb-2 mb-4 text-blue-600">🎯 Career Objective</h2>
+            <p class="text-gray-700 leading-relaxed">
+                Passionate Computer Science graduate aiming to grow as a **Full-Stack Java Developer**. Skilled in **Java**, **Spring Boot**, and **ReactJS**, **JavaScript**, with a strong interest in building scalable applications and solving real-world problems in a fast-paced environment.
+            </p>
+        </section>
+
+        <hr class="border-gray-300">
+
+        <section class="bg-white p-6 rounded-lg shadow-lg" id="skills">
+            <h2 class="text-2xl font-bold border-b-2 border-blue-500 pb-2 mb-6 text-blue-600">🛠️ Technical Skills</h2>
+            <div class="space-y-6">
+                
+                <div>
+                    <h3 class="text-lg font-semibold text-gray-700 mb-2">Frontend</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center space-x-4">
+                            <span class="w-24 text-sm font-medium">ReactJS</span>
+                            <div class="skill-bar flex-grow"><div class="skill-progress" data-level="85%"></div></div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <span class="w-24 text-sm font-medium">JavaScript</span>
+                            <div class="skill-bar flex-grow"><div class="skill-progress" data-level="80%"></div></div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <span class="w-24 text-sm font-medium">HTML/CSS</span>
+                            <div class="skill-bar flex-grow"><div class="skill-progress" data-level="90%"></div></div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <span class="w-24 text-sm font-medium">Tailwind CSS</span>
+                            <div class="skill-bar flex-grow"><div class="skill-progress" data-level="75%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold text-gray-700 mb-2">Backend</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center space-x-4">
+                            <span class="w-24 text-sm font-medium">Java</span>
+                            <div class="skill-bar flex-grow"><div class="skill-progress" data-level="95%"></div></div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <span class="w-24 text-sm font-medium">Spring Boot</span>
+                            <div class="skill-bar flex-grow"><div class="skill-progress" data-level="85%"></div></div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <span class="w-24 text-sm font-medium">Node.js/Express</span>
+                            <div class="skill-bar flex-grow"><div class="skill-progress" data-level="65%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <h3 class="text-lg font-semibold text-gray-700 mb-2">Databases</h3>
+                        <p class="text-gray-600">SQL, MongoDB</p>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-semibold text-gray-700 mb-2">Programming & Algorithms</h3>
+                        <p class="text-gray-600">C, DSA (basic)</p>
+                    </div>
+                    <div class="md:col-span-2">
+                        <h3 class="text-lg font-semibold text-gray-700 mb-2">Platforms and Tools</h3>
+                        <p class="text-gray-600">VS Code, Intellij, Jira, Docker, git, GitHub</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <hr class="border-gray-300">
+        
+        <section class="bg-white p-6 rounded-lg shadow-lg">
+            <h2 class="text-2xl font-bold border-b-2 border-blue-500 pb-2 mb-6 text-blue-600">📂 Key Projects</h2>
+            <div class="space-y-8">
+                
+                <a href="https://github.com/shwetalbodkhe79/smart-farm-crop-recommendation-system" target="_blank" class="block">
+                    <div class="project-card border border-gray-200 p-5 rounded-lg hover:border-blue-400">
+                        <h3 class="text-xl font-bold text-blue-600 mb-2">Smart Farm: Intelligent Crop Recommendation System</h3>
+                        <p class="text-sm font-medium text-gray-500 mb-3">[Spring Boot, MySQL, HTML/CSS, Thymeleaf]</p>
+                        <p class="text-gray-700 mb-4">
+                            A web-based smart agriculture platform that helps farmers choose the best crop based on soil type, rainfall, and season. The system provides detailed crop insights including sowing guidance, fertilizer recommendations, watering schedules, and harvesting duration for effective farming decisions.
+                        </p>
+                        <ul class="list-disc list-inside text-gray-600 space-y-1 text-sm">
+                            <li>**Features:** Crop Search & Filter, Smart Crop Suggestions, Related Crop Recommendations, User-Friendly Dashboard.</li>
+                            <li>**Backend Integration:** Spring Boot services and MySQL database to manage crop data and recommendation logic.</li>
+                        </ul>
+                    </div>
+                </a>
+
+                <a href="https://shwetalproject.onrender.com/" target="_blank" class="block">
+                    <div class="project-card border border-gray-200 p-5 rounded-lg hover:border-blue-400">
+                        <h3 class="text-xl font-bold text-blue-600 mb-2">LAP4YOU: Laptop E-commerce Web App (MERN Stack)</h3>
+                        <p class="text-sm font-medium text-gray-500 mb-3">[MongoDB, Express.js, React.js, Node.js]</p>
+                        <p class="text-gray-700 mb-4">
+                            A full-stack laptop e-commerce web application designed to provide users with a smooth online shopping experience for laptops and accessories. The platform allows users to browse products, add items to the cart, and place orders with real-time updates and responsive design.
+                        </p>
+                        <ul class="list-disc list-inside text-gray-600 space-y-1 text-sm">
+                            <li>**Features:** Secure User Authentication, Dynamic Product Catalog, Seamless Cart & Checkout, Responsive Design.</li>
+                            <li>**Backend Integration:** CRUD operations and RESTful APIs for managing products, inventory, and orders efficiently.</li>
+                        </ul>
+                    </div>
+                </a>
+                
+                <p class="text-center text-sm text-gray-500 mt-6">***Note: Click on any project card to open its link in a new tab.***</p>
+            </div>
+        </section>
+
+        <hr class="border-gray-300">
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <section class="bg-white p-6 rounded-lg shadow-lg">
+                <h2 class="text-2xl font-bold border-b-2 border-blue-500 pb-2 mb-4 text-blue-600">🎓 Education</h2>
+                <div class="space-y-4">
+                    <div>
+                        <h3 class="text-lg font-semibold text-gray-700">Master of Computer Applications (MCA)</h3>
+                        <p class="text-sm text-gray-500">Institute of Management and Career Courses, Pune | 2024 – 2026</p>
+                        <p class="text-gray-600 text-sm mt-1">Courses: Java, MERN, DSA, Python, SQL, MongoDB</p>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-semibold text-gray-700">Bachelor of Computer Science (BSC CS)</h3>
+                        <p class="text-sm text-gray-500">Ahmednagar College of Ahmednagar | 2021 – 2023 [**9.32 CGPA**]</p>
+                        <p class="text-gray-600 text-sm mt-1">Courses: C++, DBMS, HTML, CSS, JavaScript, OS, Networking</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-white p-6 rounded-lg shadow-lg">
+                <h2 class="text-2xl font-bold border-b-2 border-blue-500 pb-2 mb-4 text-blue-600">💡 Interests</h2>
+                <ul class="list-disc list-inside text-gray-700 space-y-1">
+                    <li>Travelling</li>
+                    <li>Playing ludo</li>
+                    <li>Volunteering at coding bootcamps</li>
+                </ul>
+            </section>
+        </div>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white mt-12">
+        <div class="max-w-4xl mx-auto p-4 text-center text-sm">
+            &copy; 2025 Shwetal Bodkhe. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const skillProgressBars = document.querySelectorAll('.skill-progress');
+
+            // Function to animate a single skill bar
+            const animateSkillBar = (bar) => {
+                const targetWidth = bar.getAttribute('data-level');
+                bar.style.width = targetWidth; // Set the width to the target value
+            };
+
+            // Set up Intersection Observer to trigger animation when skills section is visible
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1 // Trigger when 10% of the element is visible
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // If the section is visible, animate all bars inside it
+                        skillProgressBars.forEach(animateSkillBar);
+                        observer.unobserve(entry.target); // Stop observing after animation
+                    }
+                });
+            }, observerOptions);
+
+            // Observe the skills section
+            const skillsSection = document.getElementById('skills');
+            if (skillsSection) {
+                observer.observe(skillsSection);
+            }
+        });
+    </script>
+</body>
+</html>
